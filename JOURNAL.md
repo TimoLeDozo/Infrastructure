@@ -1,9 +1,10 @@
 # Journal
 
-Les étapes datées du dépôt privé, publiées sans topologie. Commits du dépôt privé : <!-- mesure:rythme -->10 en juillet, 52 en août, 220 en septembre, 60 en octobre, 745 en novembre<!-- /mesure -->.
+Les étapes datées du dépôt privé, publiées sans topologie. Commits du dépôt privé : <!-- mesure:rythme -->10 en juillet, 52 en août, 220 en septembre, 60 en octobre, 748 en novembre<!-- /mesure -->.
 
 | Date | Ce qui a changé |
 |---|---|
+| 30/11/2026 | Le correctif du 27/11 a fait cesser trois mesures faussées dans la mise à jour automatique de l'assistant, après relecture et fusion. Le serveur de code interne sur une machine dédiée accepte désormais les dépôts de branches de travail des agents. |
 | 29/11/2026 | Le relais range désormais à part les cartes datées et ne pousse plus une carte « Le JJ/MM » avant son jour. Les secrets, l'analyse Skool et le chef de quart gagnent en fiabilité, avec une reprise unique en cas de panne. La sonde de contrôle à sept jours est OK. |
 | 28/11/2026 | Des sauvegardes de nuit et des caches de sondes échouaient sous Windows (nom réservé NUL, droits privés des dossiers temporaires), ce qui est corrigé. Le hook pre-push, la bascule des tâches et le job de nuit sont réparés, et la sonde J+7 d'Upscayl est validée. |
 | 27/11/2026 | Quatre sondes sont réparties sur le poste de travail (Dell) : une panne d'accès ne rougit plus tout le parc, un repli par l'API Ollama garde l'inventaire lisible, et la sonde de sauvegarde mesure l'objectif de point de reprise (RPO) sur les propres instantanés du poste. Les cascades de moteurs de tickets (Gemini, Codex, local, Claude) sont désormais définies. |
