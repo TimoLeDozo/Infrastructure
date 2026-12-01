@@ -1,9 +1,10 @@
 # Journal
 
-Les étapes datées du dépôt privé, publiées sans topologie. Commits du dépôt privé : <!-- mesure:rythme -->10 en juillet, 52 en août, 220 en septembre, 60 en octobre, 748 en novembre<!-- /mesure -->.
+Les étapes datées du dépôt privé, publiées sans topologie. Commits du dépôt privé : <!-- mesure:rythme -->10 en juillet, 52 en août, 220 en septembre, 60 en octobre, 749 en novembre, 66 en décembre<!-- /mesure -->.
 
 | Date | Ce qui a changé |
 |---|---|
+| 01/12/2026 | Le harnais d'agents a été remis à jour (cinq moteurs audités, règles obsolètes retirées), la sauvegarde nocturne lève désormais les verrous périmés avant vérification, et un cache ramène une génération de notes de 25 minutes à 134 secondes. |
 | 30/11/2026 | Le correctif du 27/11 a fait cesser trois mesures faussées dans la mise à jour automatique de l'assistant, après relecture et fusion. Le serveur de code interne sur une machine dédiée accepte désormais les dépôts de branches de travail des agents. |
 | 29/11/2026 | Le relais range désormais à part les cartes datées et ne pousse plus une carte « Le JJ/MM » avant son jour. Les secrets, l'analyse Skool et le chef de quart gagnent en fiabilité, avec une reprise unique en cas de panne. La sonde de contrôle à sept jours est OK. |
 | 28/11/2026 | Des sauvegardes de nuit et des caches de sondes échouaient sous Windows (nom réservé NUL, droits privés des dossiers temporaires), ce qui est corrigé. Le hook pre-push, la bascule des tâches et le job de nuit sont réparés, et la sonde J+7 d'Upscayl est validée. |
