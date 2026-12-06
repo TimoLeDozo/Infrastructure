@@ -1,9 +1,10 @@
 # Journal
 
-Les étapes datées du dépôt privé, publiées sans topologie. Commits du dépôt privé : <!-- mesure:rythme -->10 en juillet, 52 en août, 220 en septembre, 60 en octobre, 749 en novembre, 103 en décembre<!-- /mesure -->.
+Les étapes datées du dépôt privé, publiées sans topologie. Commits du dépôt privé : <!-- mesure:rythme -->10 en juillet, 52 en août, 220 en septembre, 60 en octobre, 749 en novembre, 151 en décembre<!-- /mesure -->.
 
 | Date | Ce qui a changé |
 |---|---|
+| 06/12/2026 | Le répartiteur de terminaux respecte désormais un plafond de 4 agents simultanés et n'en ouvre plus au-delà. La détection des frictions (pannes récurrentes d'outils) ne prend plus une recherche vide ni un verdict négatif pour une panne. |
 | 03/12/2026 | Le conseil technique devient consultatif : un avis sur les décisions techniques est désormais produit avec une fiche sourcée. La mise à jour du 3 décembre de Claude Code a été intégrée à la configuration des agents. |
 | 02/12/2026 | Dix fusions de branches de travail ont été validées, neuf avec tests verts, dont des sondes de surveillance ajoutées ou durcies. Décisions du 02/12 appliquées : deux outils retirés du serveur Dell, plancher de 1 500 EUR rendu bloquant, chef de quart bornant les consignes du vérificateur. |
 | 01/12/2026 | Le harnais d'agents a été remis à jour (cinq moteurs audités, règles obsolètes retirées), la sauvegarde nocturne lève désormais les verrous périmés avant vérification, et un cache ramène une génération de notes de 25 minutes à 134 secondes. |
