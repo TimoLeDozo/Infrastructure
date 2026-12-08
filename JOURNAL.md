@@ -1,9 +1,10 @@
 # Journal
 
-Les étapes datées du dépôt privé, publiées sans topologie. Commits du dépôt privé : <!-- mesure:rythme -->10 en juillet, 52 en août, 220 en septembre, 60 en octobre, 749 en novembre, 170 en décembre<!-- /mesure -->.
+Les étapes datées du dépôt privé, publiées sans topologie. Commits du dépôt privé : <!-- mesure:rythme -->10 en juillet, 52 en août, 220 en septembre, 60 en octobre, 749 en novembre, 177 en décembre<!-- /mesure -->.
 
 | Date | Ce qui a changé |
 |---|---|
+| 08/12/2026 | File de décisions filtrée pour n'afficher que les tâches bloquantes, limitées à 5 par jour, avec quatre règles promues. Fusion d'une branche de 5 fichiers, tests verts, et recherche allégée des fichiers temporaires, du cache de veille et des binaires. |
 | 07/12/2026 | Fiabilisation de l'outillage IA : les lanceurs imposent explicitement le modèle Opus, la porte de quota (garde-fou d'usage) refuse réellement les dépassements, l'ingestion RAG nocturne continue sur batterie et la reprise programmée après limite d'usage se termine sans erreur. |
 | 06/12/2026 | Le répartiteur de terminaux respecte désormais un plafond de 4 agents simultanés et n'en ouvre plus au-delà. La détection des frictions (pannes récurrentes d'outils) ne prend plus une recherche vide ni un verdict négatif pour une panne. |
 | 03/12/2026 | Le conseil technique devient consultatif : un avis sur les décisions techniques est désormais produit avec une fiche sourcée. La mise à jour du 3 décembre de Claude Code a été intégrée à la configuration des agents. |
