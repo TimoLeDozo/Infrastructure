@@ -1,9 +1,10 @@
 # Journal
 
-Les étapes datées du dépôt privé, publiées sans topologie. Commits du dépôt privé : <!-- mesure:rythme -->10 en juillet, 52 en août, 220 en septembre, 60 en octobre, 749 en novembre, 207 en décembre<!-- /mesure -->.
+Les étapes datées du dépôt privé, publiées sans topologie. Commits du dépôt privé : <!-- mesure:rythme -->10 en juillet, 52 en août, 220 en septembre, 60 en octobre, 749 en novembre, 208 en décembre<!-- /mesure -->.
 
 | Date | Ce qui a changé |
 |---|---|
+| 10/12/2026 | L'outil de pilotage qui présente l'état des terminaux par projet affiche désormais en tête le dernier démarrage de Windows et les sessions de travail interrompues. |
 | 09/12/2026 | Collecte Instagram plus robuste : un profil qui ne répond pas est sauté sans bloquer le lot, et trois échecs de suite déclenchent un blocage. La sonde de quotas reprend la dernière mesure (30 min) quand l'API d'usage répond par une erreur 429. |
 | 08/12/2026 | File de décisions filtrée pour n'afficher que les tâches bloquantes, limitées à 5 par jour, avec quatre règles promues. Fusion d'une branche de 5 fichiers, tests verts, et recherche allégée des fichiers temporaires, du cache de veille et des binaires. |
 | 07/12/2026 | Fiabilisation de l'outillage IA : les lanceurs imposent explicitement le modèle Opus, la porte de quota (garde-fou d'usage) refuse réellement les dépassements, l'ingestion RAG nocturne continue sur batterie et la reprise programmée après limite d'usage se termine sans erreur. |
