@@ -1,9 +1,10 @@
 # Journal
 
-Les étapes datées du dépôt privé, publiées sans topologie. Commits du dépôt privé : <!-- mesure:rythme -->10 en juillet, 52 en août, 220 en septembre, 60 en octobre, 749 en novembre, 255 en décembre<!-- /mesure -->.
+Les étapes datées du dépôt privé, publiées sans topologie. Commits du dépôt privé : <!-- mesure:rythme -->10 en juillet, 52 en août, 220 en septembre, 60 en octobre, 749 en novembre, 257 en décembre<!-- /mesure -->.
 
 | Date | Ce qui a changé |
 |---|---|
+| 13/12/2026 | La barre d'état Windows (YASB) propose désormais des boutons Qwen et Gemma pour discuter directement avec ces modèles d'IA hébergés localement via Ollama, sur une machine Dell, sans abonnement. |
 | 12/12/2026 | La rétention des rendus vidéo propose désormais chaque lundi un retrait sans rien bloquer, et un seul modèle local reste en secours (10,2 à 0,9 Go). La relecture croisée par les modèles Gemini corrigés tourne sur Codex, sans échec de sonde. |
 | 11/12/2026 | Les tâches automatiques de l'assistant sont désormais plafonnées à 70 % du quota et limitées à 12 tours par jour. La barre de lancement du bureau liste toutes les applications, avec ajout par « + » et retrait au clic droit. Les sondes de contrôle à 7 jours des deux skills passent avec succès. |
 | 10/12/2026 | L'outil de pilotage qui présente l'état des terminaux par projet affiche désormais en tête le dernier démarrage de Windows et les sessions de travail interrompues. |
