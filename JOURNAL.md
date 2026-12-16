@@ -1,9 +1,10 @@
 # Journal
 
-Les étapes datées du dépôt privé, publiées sans topologie. Commits du dépôt privé : <!-- mesure:rythme -->10 en juillet, 52 en août, 220 en septembre, 60 en octobre, 749 en novembre, 304 en décembre<!-- /mesure -->.
+Les étapes datées du dépôt privé, publiées sans topologie. Commits du dépôt privé : <!-- mesure:rythme -->10 en juillet, 52 en août, 220 en septembre, 60 en octobre, 749 en novembre, 346 en décembre<!-- /mesure -->.
 
 | Date | Ce qui a changé |
 |---|---|
+| 16/12/2026 | 24 compétences d'agents IA relues après analyse de sécurité, avec 91 alertes hautes sur leur contenu acceptées après lecture. 11 actions manuelles en attente, obsolètes ou déjà réalisées, ont aussi été clôturées avec leur preuve. |
 | 15/12/2026 | Alerte d'espace disque fiabilisée : un seuil absolu de 20 Go remplace 10 Go et 15 %, qui alertaient à tort avec 42 Go libres sur 475. Outil de recherche wigolo : l'option --country=fr écarte les résultats Bing hors sujet. |
 | 14/12/2026 | Le répartiteur de tâches entre IA confie désormais le code à Antigravity, puis à un modèle local, puis à Claude (185 tests verts). Le quota d'Antigravity est lu sur la semaine plutôt que sur 5 heures : 78 % au lieu de 20 %. |
 | 13/12/2026 | La barre d'état Windows (YASB) propose désormais des boutons Qwen et Gemma pour discuter directement avec ces modèles d'IA hébergés localement via Ollama, sur une machine Dell, sans abonnement. |
