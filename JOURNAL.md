@@ -1,9 +1,10 @@
 # Journal
 
-Les étapes datées du dépôt privé, publiées sans topologie. Commits du dépôt privé : <!-- mesure:rythme -->10 en juillet, 52 en août, 220 en septembre, 60 en octobre, 749 en novembre, 450 en décembre<!-- /mesure -->.
+Les étapes datées du dépôt privé, publiées sans topologie. Commits du dépôt privé : <!-- mesure:rythme -->10 en juillet, 52 en août, 220 en septembre, 60 en octobre, 749 en novembre, 463 en décembre<!-- /mesure -->.
 
 | Date | Ce qui a changé |
 |---|---|
+| 20/12/2026 | Intégration dans le code principal de plusieurs lots de travaux, dont un sur la mise à jour automatique, vérifiés par des fichiers de test tous au vert. |
 | 18/12/2026 | Les tâches automatiques confiées à Claude s'exécutent désormais sur le modèle Sonnet plutôt qu'Opus : sur le banc d'essai comparatif, il obtient 7/10 contre 8/10, pour un coût divisé par 2,3. |
 | 17/12/2026 | Le contrôle automatique avant publication refuse désormais aussi les noms de clients (26 tests réussis sur 26). Le tableau récapitulant les travaux automatiques de la nuit s'ouvre au réveil, et une nouvelle nuit vide n'efface plus le précédent. |
 | 16/12/2026 | 24 compétences d'agents IA relues après analyse de sécurité, avec 91 alertes hautes sur leur contenu acceptées après lecture. 11 actions manuelles en attente, obsolètes ou déjà réalisées, ont aussi été clôturées avec leur preuve. |
