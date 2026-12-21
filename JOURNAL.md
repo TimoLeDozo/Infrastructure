@@ -1,9 +1,10 @@
 # Journal
 
-Les étapes datées du dépôt privé, publiées sans topologie. Commits du dépôt privé : <!-- mesure:rythme -->10 en juillet, 52 en août, 220 en septembre, 60 en octobre, 749 en novembre, 463 en décembre<!-- /mesure -->.
+Les étapes datées du dépôt privé, publiées sans topologie. Commits du dépôt privé : <!-- mesure:rythme -->10 en juillet, 52 en août, 220 en septembre, 60 en octobre, 749 en novembre, 569 en décembre<!-- /mesure -->.
 
 | Date | Ce qui a changé |
 |---|---|
+| 21/12/2026 | 70 tâches automatisées passent d'un script VBS, que Microsoft Defender mettait en quarantaine, à un lanceur silencieux en Python. Le détecteur de secrets du code ne sature plus la mémoire sur une ligne géante, et sa panne est signalée « non mesuré ». |
 | 20/12/2026 | Intégration dans le code principal de plusieurs lots de travaux, dont un sur la mise à jour automatique, vérifiés par des fichiers de test tous au vert. |
 | 18/12/2026 | Les tâches automatiques confiées à Claude s'exécutent désormais sur le modèle Sonnet plutôt qu'Opus : sur le banc d'essai comparatif, il obtient 7/10 contre 8/10, pour un coût divisé par 2,3. |
 | 17/12/2026 | Le contrôle automatique avant publication refuse désormais aussi les noms de clients (26 tests réussis sur 26). Le tableau récapitulant les travaux automatiques de la nuit s'ouvre au réveil, et une nouvelle nuit vide n'efface plus le précédent. |
