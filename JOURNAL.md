@@ -1,9 +1,10 @@
 # Journal
 
-Les étapes datées du dépôt privé, publiées sans topologie. Commits du dépôt privé : <!-- mesure:rythme -->10 en juillet, 52 en août, 220 en septembre, 60 en octobre, 749 en novembre, 941 en décembre<!-- /mesure -->.
+Les étapes datées du dépôt privé, publiées sans topologie. Commits du dépôt privé : <!-- mesure:rythme -->10 en juillet, 52 en août, 220 en septembre, 60 en octobre, 749 en novembre, 979 en décembre<!-- /mesure -->.
 
 | Date | Ce qui a changé |
 |---|---|
+| 27/12/2026 | Le lecteur de liens recolle désormais les pages web React chargées par morceaux : 59 guides sur 61 arrivaient tronqués. Un banc d'essai a aussi écarté le modèle d'IA CogniCore 4B, noté 29,4 contre 74,5. |
 | 26/12/2026 | La suite de tests, découpée en quatre paquets, s'exécute en 19 minutes au lieu de 50. Le scanner qui détecte les mots de passe et clés exposés va deux fois plus vite, à résultat identique, en sautant les motifs absents de chaque fichier. |
 | 24/12/2026 | Onze lots de modifications ont été intégrés, avec 18 fichiers de test réussis au total. Sur l'une des machines, les mises à jour de sécurité sont désormais automatiques et la synchronisation de fichiers n'y copie plus les rendus vidéo. |
 | 23/12/2026 | Consignes de l'assistant IA ramenées sous 9 000 caractères, contradictions levées. Les agents n'ont plus que les outils de leur liste, un événement d'agenda partagé ne lance plus de mission, six scripts inutilisés sont archivés et le démarrage fait deux fois moins de travail. |
