@@ -1,9 +1,10 @@
 # Journal
 
-Les étapes datées du dépôt privé, publiées sans topologie. Commits du dépôt privé : <!-- mesure:rythme -->10 en juillet, 52 en août, 220 en septembre, 60 en octobre, 749 en novembre, 994 en décembre<!-- /mesure -->.
+Les étapes datées du dépôt privé, publiées sans topologie. Commits du dépôt privé : <!-- mesure:rythme -->10 en juillet, 52 en août, 220 en septembre, 60 en octobre, 749 en novembre, 1008 en décembre<!-- /mesure -->.
 
 | Date | Ce qui a changé |
 |---|---|
+| 29/12/2026 | Le tableau de suivi des tâches calcule désormais l'âge réel d'une carte bloquée, avec un correctif relu et intégré. Dans la revue automatique du soir, qui relit la veille technologique, quatre manques trouvés par le modèle d'IA Gemini ont été corrigés. |
 | 28/12/2026 | Mise en place d'un wiki de onze pages qui sert de mémoire à long terme, tenu par l'IA elle-même et accompagné d'un contrôle et d'une sonde de vérification. |
 | 27/12/2026 | Le lecteur de liens recolle désormais les pages web React chargées par morceaux : 59 guides sur 61 arrivaient tronqués. Un banc d'essai a aussi écarté le modèle d'IA CogniCore 4B, noté 29,4 contre 74,5. |
 | 26/12/2026 | La suite de tests, découpée en quatre paquets, s'exécute en 19 minutes au lieu de 50. Le scanner qui détecte les mots de passe et clés exposés va deux fois plus vite, à résultat identique, en sautant les motifs absents de chaque fichier. |
