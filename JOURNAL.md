@@ -1,9 +1,10 @@
 # Journal
 
-Les étapes datées du dépôt privé, publiées sans topologie. Commits du dépôt privé : <!-- mesure:rythme -->10 en juillet, 52 en août, 220 en septembre, 60 en octobre, 749 en novembre, 1066 en décembre<!-- /mesure -->.
+Les étapes datées du dépôt privé, publiées sans topologie. Commits du dépôt privé : <!-- mesure:rythme -->10 en juillet, 52 en août, 220 en septembre, 60 en octobre, 749 en novembre, 1089 en décembre<!-- /mesure -->.
 
 | Date | Ce qui a changé |
 |---|---|
+| 31/12/2026 | Cinetic Studio est en place pour les assistants de code Claude et Codex, avec 8 scripts recréés sans les bibliothèques Skia, OpenCV ni HarfBuzz. Les macros clavier ne déclenchent plus seules la touche Entrée en boucle ni la touche Ctrl. |
 | 30/12/2026 | Le test de restauration du coffre de secrets compare désormais chaque fichier restauré à l'inventaire de référence, sans rien écrire en clair. Le résumé matinal automatisé échappe son texte avant envoi sur Telegram et ne lance aucun appel réseau sans identifiant. |
 | 29/12/2026 | Le tableau de suivi des tâches calcule désormais l'âge réel d'une carte bloquée, avec un correctif relu et intégré. Dans la revue automatique du soir, qui relit la veille technologique, quatre manques trouvés par le modèle d'IA Gemini ont été corrigés. |
 | 28/12/2026 | Mise en place d'un wiki de onze pages qui sert de mémoire à long terme, tenu par l'IA elle-même et accompagné d'un contrôle et d'une sonde de vérification. |
